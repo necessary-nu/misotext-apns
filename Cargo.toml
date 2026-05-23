@@ -1,0 +1,17 @@
+[package]
+name = "misotext-apns"
+version = "0.1.0"
+edition = "2024"
+license = "AGPL-3.0-or-later"
+description = "WebPush-to-APNS relay for Feditext/Misotext. Rust port of feditext-apns."
+repository = "https://github.com/feditext/feditext-apns"
+
+[dependencies]
+a2 = { version = "0.10.0", default-features = false, features = ["ring"] }
+anyhow = "1.0.102"
+axum = "0.8.9"
+base64 = "0.22.1"
+serde = { version = "1.0.228", features = ["derive"] }
+tokio = { version = "1.52.3", features = ["rt-multi-thread", "macros", "signal", "net"] }
+tracing = "0.1.44"
+tracing-subscriber = { version = "0.3.23", features = ["env-filter"] }
